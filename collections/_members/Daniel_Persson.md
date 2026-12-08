@@ -10,7 +10,11 @@ office:
     url: https://maps.chalmers.se/#person:chalmers:danper
 short_description: I work on mathematical aspects of AI, with focus on geometric deep learning. I also work on automorphic forms and their Fourier coefficients, with motivation from physics.
 ---
-   
+
+I am Professor of Mathematics and Head of the Division of Algebra and Geometry at the Department of Mathematical Sciences, Chalmers University of Technology and University of Gothenburg. See also my [Chalmers web page](https://www.chalmers.se/en/persons/danper/).
+
+I am also co-founder of the spin-out company [Kymeon Medical Technologies](https://kymeon.com/), which develops an AI model for ultrasound training based on my research in geometric deep learning. Read more on our [Ventures](/_pages/ventures.html) page.
+
 ## About me
 My research mostly involves aspects of group theory and representation theory in various contexts. I work on mathematical aspects of AI, with focus on geometric deep learning. I also work on automorphic forms and their Fourier coefficients, with motivation from the connection to scattering amplitudes in QFT and string theory.
 Some of my current research projects include:
@@ -34,3 +38,10 @@ I frequently give popular science lectures and engage with the general public on
 - [Daniel Persson develops the math of future AI](https://www.chalmers.se/en/current/news/mv-daniel-persson-develops-the-math-of-future-ai/) — *Chalmers University of Technology* (English)
 - [Daniel Persson utvecklar matematiken för framtidens AI](https://www.chalmers.se/aktuellt/nyheter/mv-daniel-persson-utvecklar-matematiken-for-framtidens-ai/) — *Chalmers tekniska högskola* (Swedish)
 - [Exploring the underlying symmetries of AI](/downloads/GeometricDL_spotlight.pdf) — *AI@Chalmers project spotlight*
+
+## Current grants
+
+- **WASP NEST Futures**, [Wallenberg AI, Autonomous Systems and Software Program](https://wasp-sweden.org/): *The New Frontier of Geometric Deep Learning*, 2027–2032, 20 MSEK. Main PI, with co-PIs Magdalena Larfors (Uppsala University) and [Fredrik Ohlsson](https://www.umu.se/en/staff/fredrik-ohlsson/) (Umeå University). [Press release](https://wasp-sweden.org/wasp-invests-sek-140-million-to-future-looking-research-challenges/).
+- **Project grant**, [Swedish Research Council (Vetenskapsrådet)](https://www.vr.se/english.html): *Invariant Theory and Geometric Deep Learning*, 2027–2030, 4.2 MSEK. PI.
+- **Wallenberg Proof-of-Concept grant (WALP)**, [Knut and Alice Wallenberg Foundation](https://kaw.wallenberg.org/en): *AI-Assisted Ultrasound Guidance for Scalable Medical Training*, 2026–2028. PI, in a joint project with [Jan Gerken](/members/Jan_Gerken), Carl Hallgren (Sahlgrenska University Hospital) and Sebastian Bramberger (Sindrion Technologies). [Press release](https://kaw.wallenberg.org/en/press/seven-innovation-projects-ai-quantum-technologies-or-ict-receive-grants-knut-and-alice).
+- **Vinnova**, [Sweden's innovation agency](https://www.vinnova.se/en/): *Ultrasound training for acute trauma care using AI*, 2026–2028, 2 MSEK. Project leader, in collaboration with Sahlgrenska University Hospital, Chalmers Next Labs and Sindrion Technologies.
