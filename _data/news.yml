@@ -1,3 +1,13 @@
+- date: 2026-12-02
+  headline: "WASP NEST Futures grant for *The New Frontier of Geometric Deep Learning*"
+  link: https://wasp-sweden.org/wasp-invests-sek-140-million-to-future-looking-research-challenges/
+  image: /assets/images/news/wasp_nest_futures_poster.jpg
+  text: |
+    Our project *The New Frontier of Geometric Deep Learning* has been granted 20 million SEK over five years in the WASP NEST Futures call! The project is led by [Daniel Persson](/members/Daniel_Persson) as main PI, together with co-PIs Magdalena Larfors (Uppsala University) and [Fredrik Ohlsson](https://www.umu.se/en/staff/fredrik-ohlsson/) (Umeå University), and is hosted at the Department of Mathematical Sciences at Chalmers. It is one of seven projects funded in the call and part of WASP's AI for Science initiative, as announced in the [WASP press release](https://wasp-sweden.org/wasp-invests-sek-140-million-to-future-looking-research-challenges/). We thank [WASP](https://wasp-sweden.org/) and the [Knut and Alice Wallenberg Foundation](https://kaw.wallenberg.org/en) for their trust.
+
+    Many of the most successful AI systems have symmetry built into them. A network that studies a molecule should give the same answer however the molecule is turned, and a weather model should obey the same physics everywhere on the globe. In mathematical terms this is known as equivariance: if we transform the input, the output transforms with it. The project will develop the mathematical theory of non-linear equivariant AI, bringing together gauge theory, invariant theory, differential geometry and algebraic geometry.
+
+    The grant funds PhD students and postdocs, so we will be recruiting. Keep an eye on our [positions page](/_pages/positions.html)!
 - date: 2026-11-02
   headline: "Vinnova grant for AI-supported ultrasound training in trauma care"
   image: /assets/images/news/vinnova_efast_coach.png
