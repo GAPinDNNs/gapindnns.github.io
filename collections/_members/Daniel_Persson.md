@@ -31,6 +31,7 @@ I have also written a [book](https://www.cambridge.org/core/books/eisenstein-ser
 
 I frequently give popular science lectures and engage with the general public on topics at the intersection of mathematics, physics and AI. Here are some recent interviews and articles:
 
+- [AI research aims to make ultrasound training more accessible](https://wasp-sweden.org/ai-research-aims-to-make-ultrasound-training-more-accessible/) — *WASP*
 - [AI-genombrott kan försämra förståelsen för matematik](https://fof.se/artikel/ai-genombrott-kan-forsamra-forstaelsen-for-matematik/) — *Forskning & Framsteg*
 - [Därför revolutionerar det nya AI-beviset matematiken](https://fof.se/artikel/darfor-revolutionerar-det-nya-ai-beviset-matematiken/) — *Forskning & Framsteg*
 - [A Unified Theory of the Universe with Quantum Gravity](https://www.azoquantum.com/article.aspx?ArticleID=311) — *AZoQuantum*
