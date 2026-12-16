@@ -1,3 +1,11 @@
+- date: 2026-12-13
+  headline: "WASP feature article on our AI-supported ultrasound training project"
+  link: https://wasp-sweden.org/ai-research-aims-to-make-ultrasound-training-more-accessible/
+  image: /assets/images/news/WALP_team.jpeg
+  text: |
+    [WASP](https://wasp-sweden.org/) has published a feature article, [*AI research aims to make ultrasound training more accessible*](https://wasp-sweden.org/ai-research-aims-to-make-ultrasound-training-more-accessible/), about the ultrasound project of [Jan Gerken](/members/Jan_Gerken) and [Daniel Persson](/members/Daniel_Persson), together with Carl Hallgren at Sahlgrenska University Hospital and Sebastian Bramberger at [Sindrion Technologies](https://www.sindrion.com/). The project develops an AI tool that gives trainees real-time feedback while they practise the standardized ultrasound protocol used in trauma care, so that they do not need an expert beside them at all times. It builds on our WASP-funded research in geometric deep learning and is supported by a [Proof-of-Concept grant](https://kaw.wallenberg.org/en/press/seven-innovation-projects-ai-quantum-technologies-or-ict-receive-grants-knut-and-alice) from the [Knut and Alice Wallenberg Foundation](https://kaw.wallenberg.org/en).
+
+    So far the work covers one of the six views in the protocol. The next steps are to extend it to all six, to integrate the trained model into software that clinicians can use, and to show that it improves learning outcomes.
 - date: 2026-12-02
   headline: "WASP NEST Futures grant for *The New Frontier of Geometric Deep Learning*"
   link: https://wasp-sweden.org/wasp-invests-sek-140-million-to-future-looking-research-challenges/

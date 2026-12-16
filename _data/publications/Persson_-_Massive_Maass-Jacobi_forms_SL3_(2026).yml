@@ -1,0 +1,18 @@
+title: Massive Maass-Jacobi forms from SL(3) Eisenstein series
+id: Persson_-_Massive_Maass-Jacobi_forms_SL3_(2026)
+author:
+  - family: Berg
+    given: Marcus
+  - family: Persson
+    given: Daniel
+issued: '2026-12-14'
+DOI:
+URL:
+abstract: |
+  We show that massive Maass-Jacobi forms arise in the Fourier expansion of a degenerate $$\mathrm{SL}(3)$$ lattice Eisenstein series along a maximal parabolic subgroup. Viewed from the $$\mathrm{SL}(2)$$ subgroup of the Levi factor, the additional Cartan modulus becomes the invariant mass parameter, and the oscillatory part of the expansion is a tower of massive Kronecker-Eisenstein series. Projection onto primitive elliptic characters recovers the primitive massive Eisenstein series at every positive value of the mass. Equivalently, this series is the Poincaré series of a single Fourier coefficient of the $$\mathrm{SL}(3)$$ series, which gives a precise form to a conjecture made in our earlier work. We also describe the complete non-abelian Fourier expansion along the Heisenberg group and relate the tower to the Kronecker limit formula for ternary lattices. Finally, we express the magnitudes of massless Dirac determinants on a three-torus through the same lattice Eisenstein series.
+publisher:
+preprint:
+  URL: https://arxiv.org/abs/2612.22013
+  name: arXiv
+type: article
+tags:
